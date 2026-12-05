@@ -3,7 +3,14 @@
 The Nermien Ismail Schools growth plan — 44 initiatives across 7 tracks — as one shared,
 editable room rather than a document.
 
-**Live:** https://claude.ai/artifact/PFXy6YWHfiW3Z8FBUYzRtn
+**The working room:** https://claude.ai/artifact/PFXy6YWHfiW3Z8FBUYzRtn — shared and live;
+what the team edits here, everyone sees.
+
+**This copy:** https://anwarr97.github.io/NIS-Growth-Command-Room/ — the same screens, but
+**solo**. The shared database only exists inside claude.ai, so this page falls back to the
+browser it is open in and says **"This browser only"** in the header. Edits made here reach
+nobody. Use it to read the plan or to show it; use the room above to work in it.
+
 **Last published:** 5 December 2026
 
 ---
