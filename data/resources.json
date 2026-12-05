@@ -1,0 +1,308 @@
+[
+  {
+    "id": "R1",
+    "name": "Sports pitches and courts",
+    "kind": "Physical",
+    "holder": "Activities",
+    "where": "Campuses with pitches",
+    "unit": "free hours a week",
+    "capacity": "",
+    "free_when": "After school, weekends, school holidays",
+    "used_by": ["X9", "P2", "X10", "E3"],
+    "evidence": "X9 says it outright: \"Rent pitches and sports facilities by the hour after school and at weekends\", for \"recurring revenue from idle facilities\".",
+    "source": "plan",
+    "ideas": [
+      "Four initiatives want the same pitches — hourly rental, the sports academy, the club and the Cup. Decide the order before the same hour is sold twice.",
+      "One booking sheet for the pitches would turn all four into a single capacity question instead of four separate ones."
+    ]
+  },
+  {
+    "id": "R2",
+    "name": "Nursery rooms after hours",
+    "kind": "Physical",
+    "holder": "Academic",
+    "where": "Every nursery site",
+    "unit": "rooms free after 2pm",
+    "capacity": "",
+    "free_when": "Afternoons on school days",
+    "used_by": ["N1", "X2", "X3"],
+    "evidence": "N1's stated goal is \"use nursery space after hours and add recurring revenue\".",
+    "source": "plan",
+    "ideas": [
+      "The afternoon program is the only thing in the plan using these rooms. Whatever it fills, the rest of the afternoon stays empty.",
+      "The same rooms could carry parent sessions or language classes on the days the activity program does not run."
+    ]
+  },
+  {
+    "id": "R3",
+    "name": "Campuses during the long holiday",
+    "kind": "Physical",
+    "holder": "Activities",
+    "where": "All campuses",
+    "unit": "empty weeks a year",
+    "capacity": "",
+    "free_when": "Summer and mid-year holidays",
+    "used_by": ["E6"],
+    "evidence": "E6 is built on it: a summer camp \"open to any child\", for \"summer revenue and an enrollment funnel\".",
+    "source": "plan",
+    "ideas": [
+      "One camp is claiming the whole holiday. Count the weeks it actually uses — the rest is the real number.",
+      "Holiday weeks are also when teacher training (P6) can run without taking teachers out of class."
+    ]
+  },
+  {
+    "id": "R4",
+    "name": "Halls and stages",
+    "kind": "Physical",
+    "holder": "Marketing",
+    "where": "Campus halls",
+    "unit": "event days free a term",
+    "capacity": "",
+    "free_when": "Outside exam weeks",
+    "used_by": ["E1", "E7", "E5", "C3", "V2", "V3"],
+    "evidence": "Six initiatives need a room full of people: the Future Summit, TEDxNIS, the career fair, the principals' forum, Demo Day and the NIS Market.",
+    "source": "plan",
+    "ideas": [
+      "Six events, one hall. Put all six on one calendar first; two of them colliding in the same month is the likeliest way this plan slips.",
+      "Pair events that share an audience — the career fair and university pathways, Demo Day and the Launchpad — and the hall carries both in one setup."
+    ]
+  },
+  {
+    "id": "R5",
+    "name": "AI, VR and robotics labs",
+    "kind": "Physical",
+    "holder": "IT",
+    "where": "Campuses with labs",
+    "unit": "lab hours free a week",
+    "capacity": "",
+    "free_when": "Outside timetabled lessons",
+    "used_by": ["S2", "X5", "E2", "E4", "I3"],
+    "evidence": "S2 invites families to \"try VR, the AI lab and robotics themselves\"; X5 wants \"labs and robotics on every campus\".",
+    "source": "plan",
+    "ideas": [
+      "The labs are the proof behind the whole AI story — open days, the hackathon, the festival and the STEM track all point at them.",
+      "X5 says every campus. Mark which campuses have a lab today; the gap is what X5 actually has to buy."
+    ]
+  },
+  {
+    "id": "R6",
+    "name": "Empty seats across the 6 campuses",
+    "kind": "Physical",
+    "holder": "Admissions",
+    "where": "6 campuses",
+    "unit": "empty seats now",
+    "capacity": "",
+    "free_when": "Now, until the seat is sold",
+    "used_by": ["S1", "P5"],
+    "evidence": "S1 exists to measure exactly this: \"map seats, occupancy and lead-to-enrollment conversion for all 6 campuses\".",
+    "source": "plan",
+    "ideas": [
+      "This is the one capacity number the plan already promises to produce. Everything else in Resources can wait for S1 to land.",
+      "P5 sells blocks of these seats to employers in the New Capital — it cannot be sized before S1 says how many seats are free there."
+    ]
+  },
+  {
+    "id": "R7",
+    "name": "Classrooms outside school hours",
+    "kind": "Physical",
+    "holder": "Academic",
+    "where": "All campuses",
+    "unit": "rooms free after 3pm",
+    "capacity": "",
+    "free_when": "Late afternoons and weekends",
+    "used_by": ["P6", "N1"],
+    "evidence": "P6 sells teacher training and blended-learning know-how to other schools — training needs rooms, and the plan names no other venue.",
+    "source": "plan",
+    "ideas": [
+      "Training other schools' teachers in NIS classrooms is also a tour of the school. Treat it as a venue, not just a room.",
+      "Nothing else in the plan uses this time. It is the largest block of idle space the school owns."
+    ]
+  },
+  {
+    "id": "R8",
+    "name": "Open space and courtyards",
+    "kind": "Physical",
+    "holder": "Activities",
+    "where": "All campuses",
+    "unit": "market or fair days a term",
+    "capacity": "",
+    "free_when": "Weekends",
+    "used_by": ["V3", "E4"],
+    "evidence": "V3 is a \"monthly market where students sell their products to families and the community\"; E4 takes the same format into compounds.",
+    "source": "plan",
+    "ideas": [
+      "A monthly market is twelve days of community traffic a year on space that costs nothing.",
+      "The same footprint carries the family festival (E4) when a compound will not host it."
+    ]
+  },
+  {
+    "id": "R9",
+    "name": "School buses",
+    "kind": "Physical",
+    "holder": "",
+    "where": "",
+    "unit": "buses idle midday and weekends",
+    "capacity": "",
+    "free_when": "Between the morning and afternoon runs, weekends",
+    "used_by": [],
+    "evidence": "The fleet only appears in the plan as a feature of the parent app (I2). Nothing in the plan earns anything from it.",
+    "source": "suggested",
+    "ideas": [
+      "Buses sit still between the two runs and all weekend. Camp (E6), the club (X10) and the market (V3) all need people brought in.",
+      "If the fleet is contracted rather than owned, say so here and delete the row."
+    ]
+  },
+  {
+    "id": "R11",
+    "name": "Teachers trained in blended learning",
+    "kind": "Human",
+    "holder": "Academic",
+    "where": "All campuses",
+    "unit": "teachers able to train others",
+    "capacity": "",
+    "free_when": "Holidays and after hours",
+    "used_by": ["P6", "C3", "P1", "I3"],
+    "evidence": "P6 sells \"NIS teacher training and blended-learning know-how to other schools\" as \"a new B2B revenue line\"; C3 showcases the same expertise to school leaders.",
+    "source": "plan",
+    "ideas": [
+      "This is the only resource in the plan that is sold as a product rather than rented. It needs named teachers, not a department.",
+      "P1 (Microsoft or Google) would pay for the training itself — the same teachers get certified while they are being trained to teach others."
+    ]
+  },
+  {
+    "id": "R12",
+    "name": "Leadership on stage",
+    "kind": "Human",
+    "holder": "Hassanein (Growth)",
+    "where": "Egypt and the Gulf",
+    "unit": "speaking slots a term",
+    "capacity": "",
+    "free_when": "Conference season",
+    "used_by": ["C2", "C1", "E1"],
+    "evidence": "C2 has NIS leadership speaking \"on blended learning and AI in schools\" to \"position NIS as the reference school\".",
+    "source": "plan",
+    "ideas": [
+      "Every talk is also the Blended Learning Academy's sales pitch (P6) and the principals' forum's invitation list (C3). One trip, three jobs.",
+      "Decide how many talks a term the leadership can really do before the plan assumes more."
+    ]
+  },
+  {
+    "id": "R13",
+    "name": "Admissions team",
+    "kind": "Human",
+    "holder": "Admissions",
+    "where": "6 campuses",
+    "unit": "leads handled a week",
+    "capacity": "",
+    "free_when": "Outside admissions season",
+    "used_by": ["S1", "I1", "S3", "X8", "S2"],
+    "evidence": "Every lead the plan generates lands on this team — the CRM (I1), the referral program (S3), loyalty (X8) and the open days (S2).",
+    "source": "plan",
+    "ideas": [
+      "The events in the plan are lead machines. If this team's weekly limit is lower than what the events produce, the leads are the loss.",
+      "The CRM (I1) is what makes this capacity measurable instead of assumed. It is the first thing to finish."
+    ]
+  },
+  {
+    "id": "R14",
+    "name": "IT and data build capacity",
+    "kind": "Human",
+    "holder": "IT",
+    "where": "Group",
+    "unit": "build days a month",
+    "capacity": "",
+    "free_when": "—",
+    "used_by": ["I1", "I2", "I3", "I4", "X6"],
+    "evidence": "Five initiatives in the plan are systems that have to be built: the admissions CRM, the parent app, the AI tutor and teacher tools, early-warning analytics and the HR system.",
+    "source": "plan",
+    "ideas": [
+      "Three of the five sit with IT and two elsewhere, but all five need the same build capacity. Sequence them, or buy outside build help.",
+      "I1 feeds S1, S3 and X8. If one of the five has to go first, the evidence points at the CRM."
+    ]
+  },
+  {
+    "id": "R15",
+    "name": "Activities team",
+    "kind": "Human",
+    "holder": "Activities",
+    "where": "All campuses",
+    "unit": "event days a term",
+    "capacity": "",
+    "free_when": "Term time and holidays",
+    "used_by": ["E6", "V3", "E3", "N1", "X10"],
+    "evidence": "The camp, the monthly market, the NIS Cup, the afternoon nursery program and the sports club are all run by the same team.",
+    "source": "plan",
+    "ideas": [
+      "A monthly market plus a camp plus a tournament is a full year for one team. Count the days before adding a sixth.",
+      "Most of these are repeatable formats. Written down once, a campus can run them without the central team."
+    ]
+  },
+  {
+    "id": "R16",
+    "name": "Career counselling",
+    "kind": "Human",
+    "holder": "Career counselling",
+    "where": "High school",
+    "unit": "partner meetings a month",
+    "capacity": "",
+    "free_when": "Outside application season",
+    "used_by": ["E5", "P3", "P4"],
+    "evidence": "The fair (E5) and the university pathways (P3) are owned by this desk; the internship partners (P4), owned by BD, place the students it advises.",
+    "source": "plan",
+    "ideas": [
+      "Universities and companies come to the same fair. One conversation can produce a pathway agreement and an internship offer.",
+      "This is a one or two person desk carrying three initiatives — the likeliest quiet bottleneck in the plan."
+    ]
+  },
+  {
+    "id": "R17",
+    "name": "Students in Grades 9–12",
+    "kind": "Human",
+    "holder": "Academic",
+    "where": "All campuses",
+    "unit": "students who can join a program",
+    "capacity": "",
+    "free_when": "Term time, outside exams",
+    "used_by": ["V1", "V2", "V4", "E2", "P4"],
+    "evidence": "The Launchpad is \"a yearly startup program for Grades 9–12\"; Demo Day, the global competitions, the hackathon and the internships draw on the same students.",
+    "source": "plan",
+    "ideas": [
+      "Five programs, one group of students, and exams fixed in the calendar. Lay them on the school year before promising cohorts.",
+      "These students are the plan's best proof to parents and sponsors. The showcase is as valuable as the program."
+    ]
+  },
+  {
+    "id": "R18",
+    "name": "Current parent families",
+    "kind": "Human",
+    "holder": "Marketing",
+    "where": "6 campuses",
+    "unit": "families who can refer",
+    "capacity": "",
+    "free_when": "Always",
+    "used_by": ["S3", "X8", "E4"],
+    "evidence": "S3 wants referrals to become \"a top-3 lead source\"; X8 rewards siblings, re-enrollment and referrals from the same families.",
+    "source": "plan",
+    "ideas": [
+      "The cheapest audience the school has, and the only one that can be asked twice a year without a budget.",
+      "A referral only counts once the CRM (I1) records where the enrollment came from."
+    ]
+  },
+  {
+    "id": "R19",
+    "name": "Alumni",
+    "kind": "Human",
+    "holder": "",
+    "where": "",
+    "unit": "reachable alumni",
+    "capacity": "",
+    "free_when": "",
+    "used_by": [],
+    "evidence": "No initiative in the plan mentions alumni. Listed here because it is a resource the plan does not use, not because the plan named it.",
+    "source": "suggested",
+    "ideas": [
+      "Alumni are the natural speakers for the career fair (E5), mentors for the Launchpad (V1) and the proof behind the university pathways (P3).",
+      "If there is no alumni list, that is the finding — and it is a cheap one to fix."
+    ]
+  }
+]
